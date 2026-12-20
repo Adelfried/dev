@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Habla Inglés</string>
+    <string name="title_activity_main">Habla Inglés</string>
+    <string name="package_name">com.muviet.hablaingles</string>
+    <string name="custom_url_scheme">com.muviet.hablaingles</string>
+</resources>

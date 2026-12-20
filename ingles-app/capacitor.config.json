@@ -1,0 +1,6 @@
+{
+  "appId": "com.muviet.hablaingles",
+  "appName": "Habla Inglés",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0f172a" }
+}
