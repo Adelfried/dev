@@ -1,12 +1,11 @@
 {
   "name": "habla-ingles",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
-  "description": "App para aprender ingl\u00e9s desde espa\u00f1ol",
+  "description": "App para aprender inglés desde español",
   "scripts": {
     "serve": "npx --yes http-server www -p 8080 -c-1",
-    "sync": "npx cap sync android",
-    "build:sdk": "esbuild src/claude-sdk-entry.js --bundle --minify --format=iife --platform=browser --target=chrome100 --outfile=www/vendor/claude-sdk.js"
+    "sync": "npx cap sync android"
   },
   "dependencies": {
     "@capacitor-community/speech-recognition": "^9.0.0",
@@ -14,11 +13,11 @@
     "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/core": "^9.2.0",
-    "@capacitor/haptics": "^9.0.0"
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capgo/capacitor-llm": "^9.0.2"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.23.0",
-    "@capacitor/cli": "^9.2.0",
-    "esbuild": "^0.28.2"
+    "@capacitor/cli": "^9.2.0"
   }
 }

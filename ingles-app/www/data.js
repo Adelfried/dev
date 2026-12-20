@@ -96,5 +96,21 @@ window.UNITS = [
       { en: "I have a reservation", es: "Tengo una reservación", say: "ái jav a re-ser-VÉI-shon" },
       { en: "How far is it?", es: "¿Qué tan lejos queda?", say: "jáu FAR is it" }
     ]
+  },
+  {
+    id: "callcenter",
+    icon: "🎧",
+    title: "Frases de call center",
+    sub: "Lo que dice un agente en cada llamada",
+    items: [
+      { en: "Thank you for calling. How may I help you?", es: "Gracias por llamar. ¿En qué le puedo ayudar?", say: "zenk yu for KÓ-ling. jáu mei ái JELP yu" },
+      { en: "May I have your account number, please?", es: "¿Me da su número de cuenta, por favor?", say: "mei ái jav yor a-KÁUNT NÁM-ber, plis" },
+      { en: "I understand how frustrating this is", es: "Entiendo lo frustrante que es esto", say: "ái an-der-STÁND jáu FRAS-trei-ting dis is" },
+      { en: "I apologize for the inconvenience", es: "Le pido disculpas por el inconveniente", say: "ái a-PÓ-lo-yais for di in-con-VÍ-nians" },
+      { en: "May I place you on a brief hold?", es: "¿Le puedo poner en espera un momento?", say: "mei ái pléis yu on a brif JÓULD" },
+      { en: "Thank you for holding", es: "Gracias por esperar", say: "zenk yu for JÓUL-ding" },
+      { en: "Let me transfer you to the right department", es: "Permítame transferirle al departamento correcto", say: "let mi TRANS-fer yu tu de ráit di-PÁRT-ment" },
+      { en: "Is there anything else I can help you with?", es: "¿Hay algo más en lo que le pueda ayudar?", say: "is der É-ni-zing els ái can JELP yu wiz" }
+    ]
   }
 ];

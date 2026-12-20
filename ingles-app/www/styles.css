@@ -247,3 +247,56 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; }
 @keyframes blink { 0%, 80%, 100% { opacity: .3; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-4px); } }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+
+/* ================= v0.3: entrevista con IA local ================= */
+.prep { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.prep-btn { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 14px 12px; font-weight: 700;
+  font-size: 14px; text-align: left; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 4px 0 var(--line); animation: enter .35s both; }
+.prep-btn span { font-size: 26px; }
+.prep-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
+.mode { width: 100%; text-align: left; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 16px;
+  margin-top: 12px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 4px 0 var(--line); animation: enter .35s both; }
+.mode b { font-size: 17px; }
+.mode span { color: var(--muted); font-size: 14px; line-height: 1.35; }
+.mode:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--line); }
+.mode.on { border-color: var(--brand); box-shadow: 0 4px 0 var(--brand-dark); }
+.mode:disabled { opacity: .6; }
+.dl { margin-top: 16px; }
+.q-item { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; text-align: left; background: var(--card);
+  border-radius: 14px; padding: 14px; margin-bottom: 8px; animation: enter .3s both; }
+.q-item b { display: block; font-size: 16px; }
+.q-item small { color: var(--muted); font-size: 14px; }
+.q-item > span { color: var(--muted); font-size: 22px; flex: none; }
+.score-chip { font-style: normal; font-weight: 800; font-size: 13px; padding: 4px 9px; border-radius: 999px; background: var(--line); flex: none; }
+.score-chip.great { background: #14532d; color: #86efac; }
+.score-chip.ok { background: #422006; color: var(--gold); }
+.score-chip.bad { background: #7f1d1d; color: #fca5a5; }
+.model-answer { font-size: 17px; line-height: 1.55; }
+
+/* Sala de entrevista */
+.int-progress { height: 6px; margin-bottom: 8px; }
+.note { align-self: center; text-align: center; color: var(--muted); font-size: 13px; background: #1e293b80; padding: 8px 12px; border-radius: 12px; max-width: 90%; }
+.msg.customer { background: #3b0764; }
+.who { font-size: 12px; font-weight: 800; color: #e9d5ff; margin-bottom: 4px; }
+.msg-tip { display: none; color: var(--gold); font-size: 14px; margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--line); }
+.msg.show-tip .msg-tip { display: block; }
+.eval { display: block; margin-top: 8px; width: 100%; text-align: left; font-size: 13px; font-weight: 800; padding: 7px 10px; border-radius: 10px;
+  background: #ffffff22; color: #fff; }
+.eval.pending { opacity: .8; animation: breathe 1.6s infinite; }
+.eval.great { background: #14532d; color: #86efac; }
+.eval.ok { background: #422006; color: var(--gold); }
+.eval.bad { background: #7f1d1d; color: #fecaca; }
+.eval-box { display: none; margin-top: 8px; background: #0f172acc; border-radius: 12px; padding: 10px; font-size: 15px; }
+.msg.you.open .eval-box { display: block; animation: slideUp .25s both; }
+.fb-line { margin-bottom: 8px; line-height: 1.4; color: #e2e8f0; }
+.fb-line.good { color: #bbf7d0; }
+.fb-better { background: #14532d55; border-left: 3px solid var(--brand); padding: 8px 10px; border-radius: 8px; margin-bottom: 8px; color: #dcfce7; line-height: 1.45; }
+.fb-better small { display: block; color: #86efac; font-weight: 800; font-size: 12px; margin-bottom: 2px; }
+
+/* Reporte por respuesta */
+.rep-card.answer { border-left: 4px solid var(--line); }
+.rep-card.answer.great { border-left-color: var(--brand); }
+.rep-card.answer.ok { border-left-color: var(--gold); }
+.rep-card.answer.bad { border-left-color: #ef4444; }
+.ans-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; margin-bottom: 8px; }
+.fix-bad.nostrike { text-decoration: none; color: #cbd5e1; margin-bottom: 10px; font-style: italic; }

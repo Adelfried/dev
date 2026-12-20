@@ -2,17 +2,14 @@
 
 App Android para aprender inglés desde español. Hecha con HTML/JS + Capacitor.
 
-## Novedades v0.2
-- **Habla con Mia (IA):** conversación por voz en inglés con 6 temas y 3 niveles. Mia responde en voz alta, traduce al español si tocas 🇪🇸 y te sugiere qué decir.
-- **Reporte al terminar:** puntuación, nivel estimado, correcciones (lo que dijiste → cómo se dice mejor → por qué), frases para sonar natural y tips de pronunciación.
-- **Efectos:** sonidos, vibración, confeti, combos de respuestas seguidas, animaciones y celebración al cumplir la meta o desbloquear unidades.
-- **Ajustes:** sonido y vibración on/off, clave de API, borrar progreso.
-
-### Cómo activar a Mia
-Necesita una clave de API de Anthropic (platform.claude.com → API keys). Se pega en la app y se guarda solo en el celular.
-Usa el modelo `claude-opus-5-5`. Si algún día la app se comparte con otras personas, hay que pasar la clave a un servidor propio en vez de dejarla en el celular.
-
-Para actualizar el SDK de la IA: `npm run build:sdk` (genera `www/vendor/claude-sdk.js`).
+## Novedades v0.3 · Entrevista de call center con IA en el celular
+- **Sin API ni internet:** Mia corre dentro del celular con Gemma 4 (LiteRT-LM, plugin `@capgo/capacitor-llm`). Se descarga una vez: Mia Pro (E4B, ~4 GB, recomendado para S24) o Mia Lite (E2B, ~2.5 GB).
+- **Entrevista completa:** reclutador (filtro) → supervisor (operaciones) → llamada de prueba con cliente molesto → cierre. También hay modo rápido (3 preguntas) y solo llamada.
+- **Análisis de cada respuesta:** nota del 1 al 10, qué hiciste bien, errores de inglés y de contenido, y una versión mejorada de TU respuesta con audio. Puedes repetir cualquier pregunta.
+- **Reporte final:** nivel estimado, veredicto (¿pasarías?), 3 cosas para mejorar y tus respuestas ordenadas de la más floja a la mejor.
+- **Preguntas y respuestas modelo:** 12 preguntas típicas de entrevista de BPO con por qué las preguntan, cómo responder, respuesta modelo con audio y frases clave.
+- **Lección nueva:** Frases de call center.
+- Se quitó la conexión con la API de Claude.
 
 ## Qué trae (v0.1)
 - 6 unidades, 48 frases: saludos, preséntate, números, comida, redes sociales, viajar.
